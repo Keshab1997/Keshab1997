@@ -155,10 +155,10 @@
 
 ## 🧰 Flutter App Studio Toolkit
 
-> *Complete 39-repo Flutter ecosystem — from 1-click app creation, CI/CD, Play Store + GitHub auto-updaters, universal UI/UX kits, and Play Store compliance to Bangla localization, UPI & PDF billing, AI quota/caching, offline-to-cloud sync (Supabase & Firebase), and Play Store launch automation.*
+> *Complete 40-repo Flutter ecosystem — from 1-click app creation, CI/CD, Play Store + GitHub auto-updaters, universal UI/UX kits, and Play Store compliance to Bangla localization, UPI & PDF billing, central AI Key Hub + reusable Flutter Chat Studio Kit, AI quota/caching, offline-to-cloud sync (Supabase & Firebase), and Play Store launch automation.*
 
 <p align="center">
-  <a href="https://github.com/Keshab1997?tab=repositories&q=topic%3Aflutter-studio"><img src="https://img.shields.io/badge/Filter%20All%2039%20Repos-topic%3Aflutter--studio-22D3EE?style=for-the-badge&logo=flutter&logoColor=white" alt="Filter all 39 Flutter Studio repos"></a>
+  <a href="https://github.com/Keshab1997?tab=repositories&q=topic%3Aflutter-studio"><img src="https://img.shields.io/badge/Filter%20All%2040%20Repos-topic%3Aflutter--studio-22D3EE?style=for-the-badge&logo=flutter&logoColor=white" alt="Filter all 40 Flutter Studio repos"></a>
   <a href="https://github.com/Keshab1997/flutter-app-starter/generate"><img src="https://img.shields.io/badge/1--Click%20New%20App-Use%20Template-33D17E?style=for-the-badge&logo=github&logoColor=white" alt="Use flutter-app-starter template"></a>
 </p>
 
@@ -203,6 +203,7 @@
 | **37** | [**`store_launch_kit`**](https://github.com/Keshab1997/store_launch_kit) | ![Store CLI](https://img.shields.io/badge/Store%20CLI-F97316?style=flat-square) | **Zero-Canva Play Store Pack** — 1-command Feature Graphic (`1024×500`), framed Screenshots (`1080×1920`), `512×512` icon & EN/বাংলা Release Notes |
 | **38** | [**`flutter-bootstrap`**](https://github.com/Keshab1997/flutter-bootstrap) | ![DevOps](https://img.shields.io/badge/DevOps-64748B?style=flat-square) | **40s Flutter SDK Setup** — gives any fresh AI-agent sandbox a SHA-256-verified Flutter SDK with zero manual setup |
 | **39** | [**`agent-bootstrap`**](https://github.com/Keshab1997/agent-bootstrap) | ![DevOps](https://img.shields.io/badge/DevOps-64748B?style=flat-square) | **Zero-Secret Agent Pairing** — one-step GitHub OAuth device-flow pairing for AI coding agents |
+| **40** | [**`ai_key_hub`**](https://github.com/Keshab1997/ai_key_hub) | ![AI Hub + Kit](https://img.shields.io/badge/AI%20Hub%20%2B%20Kit-6366F1?style=flat-square) | **Central Supabase AI Key Hub + Reusable Flutter Chat Studio Kit** — multi-provider failover proxy, response cache & Eco Token Saver, Obsidian Web Dashboard + drop-in [`client_flutter_chat`](https://github.com/Keshab1997/ai_key_hub/tree/main/client_flutter_chat) (SSE, LaTeX, Local Doc Vault RAG, Memory & History), [`client_dart`](https://github.com/Keshab1997/ai_key_hub/tree/main/client_dart) & [`client_flutter_ocr`](https://github.com/Keshab1997/ai_key_hub/tree/main/client_flutter_ocr) |
 
 <div align="center">
 
